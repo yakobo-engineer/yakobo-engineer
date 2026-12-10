@@ -6,25 +6,26 @@ I am a Software Engineer with a Bachelor's degree in Computer Science (Software 
 
 My engineering interests include backend development, database architecture, API engineering, application security, software architecture and SaaS platforms.
 
-I enjoy transforming complex requirements into structured, maintainable software solutions, with an emphasis on good architecture, secure implementation, automated testing and continuous improvement.
+I enjoy transforming complex requirements into structured, maintainable software solutions, with an emphasis on sound architecture, secure implementation, automated testing and continuous improvement.
 
-I am based in Tanzania and open to **international remote employment, freelance contracts, consulting opportunities and meaningful technology collaborations**. I am flexible with mutually agreed working schedules and international time zones.
+Based in Tanzania, I am open to **international remote employment, freelance contracts, consulting opportunities and meaningful technology collaborations**. I welcome working with distributed teams and mutually agreed schedules across international time zones.
 
 ---
 
 ## Technical Skills & Engineering Focus
 
-| Category | Technologies & Capabilities |
-|---|---|
-| Programming Languages | TypeScript, JavaScript |
-| Backend Development | Node.js, REST API Development |
-| Databases | PostgreSQL, Relational Data Modelling |
-| ORM | Prisma |
-| Software Architecture | Modular Architecture, Domain-Oriented Design, System Design |
-| Application Security | Authentication, Authorization, Role-Based Access Control, Permissions |
-| Testing & Quality | Unit Testing, Integration Testing, Automated Testing, TypeScript Validation |
-| Development Tools | Git, GitHub, npm, GitHub Actions |
-| Engineering Practices | Database Migrations, API Design, Maintainable Code, Continuous Validation |
+| Category                | Technologies & Capabilities                                                 |
+| ----------------------- | --------------------------------------------------------------------------- |
+| Programming Languages   | TypeScript, JavaScript                                                      |
+| Backend Development     | Node.js, REST API Development                                               |
+| Databases               | PostgreSQL, MySQL, Relational Data Modelling                                |
+| ORM                     | Prisma                                                                      |
+| Software Architecture   | Modular Architecture, Domain-Oriented Design, System Design                 |
+| Application Security    | Authentication, Authorization, Role-Based Access Control, Permissions       |
+| Testing & Quality       | Unit Testing, Integration Testing, Automated Testing, TypeScript Validation |
+| Development Tools       | Git, GitHub, npm, GitHub Actions                                            |
+| Engineering Practices   | Database Migrations, API Design, Maintainable Code, Continuous Validation   |
+| Application Development | Backend and Full-Stack Web Application Development                          |
 
 ---
 
@@ -33,6 +34,10 @@ I am based in Tanzania and open to **international remote employment, freelance 
 ## INDALIVO — The Global Business Ecosystem
 
 **Building an integrated digital ecosystem for businesses, independent professionals, customers and opportunities.**
+
+**Public GitHub Showcase:** [Explore INDALIVO](https://github.com/yakobo-engineer/indalivo-showcase)
+
+Explore the product overview, ecosystem vision and selected application screenshots in the public showcase repository.
 
 INDALIVO is an independently developed technology platform under active development, envisioned to evolve into a **Global Business Ecosystem**.
 
@@ -110,7 +115,11 @@ INDALIVO is an evolving platform, not a claim of a fully completed or commercial
 
 Individual foundations and modules have been implemented and tested, while other capabilities remain under active development or form part of the longer-term product direction. The Credit System is currently paused and incomplete.
 
+Publishing discovery and two-way engagement capabilities are also being developed progressively. Planned functionality should not be interpreted as completed or commercially released functionality.
+
 The broader vision is to progressively develop these connected capabilities into an integrated ecosystem with the potential to serve businesses and professionals across international markets.
+
+For an overview of the product and selected implementation evidence, visit the [INDALIVO Public GitHub Showcase](https://github.com/yakobo-engineer/indalivo-showcase).
 
 ---
 
@@ -122,7 +131,7 @@ Areas in which I can contribute include:
 
 - Backend Development with TypeScript and Node.js.
 - REST API Design, Development and Integration.
-- PostgreSQL Database Design and Development.
+- PostgreSQL and MySQL Database Design and Development.
 - Prisma ORM and Database Management.
 - SaaS and Business Application Development.
 - Authentication, Authorization and Access Control.
@@ -139,6 +148,8 @@ Areas in which I can contribute include:
 - SaaS and Business Application Development.
 - Technical Consulting within my areas of expertise.
 - Long-Term Software Development Collaborations.
+
+I am available for international remote employment, freelance and contract engagements, with working arrangements agreed across time zones.
 
 I value clear communication, professional accountability, maintainable solutions and productive collaboration with distributed teams.
 
@@ -194,10 +205,12 @@ Whether you are looking for a Software Engineer, need help developing a software
 
 **GitHub:** [github.com/yakobo-engineer](https://github.com/yakobo-engineer)
 
+**LinkedIn:** [linkedin.com/in/yakobo-andondile](https://linkedin.com/in/yakobo-andondile)
+
 **Location:** Tanzania
 
 **Availability:** International Remote Work | Freelance | Contract | Partnerships | Technology Collaboration
 
 ---
 
-*Engineering practical solutions. Building ambitious technology. Creating opportunities with a global perspective.*
+_Engineering practical solutions. Building ambitious technology. Creating opportunities with a global perspective._
