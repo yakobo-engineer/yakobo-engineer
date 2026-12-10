@@ -205,7 +205,7 @@ Whether you are looking for a Software Engineer, need help developing a software
 
 **GitHub:** [github.com/yakobo-engineer](https://github.com/yakobo-engineer)
 
-**LinkedIn:** [linkedin.com/in/yakobo-andondile](https://linkedin.com/in/yakobo-andondile)
+**LinkedIn:** [linkedin.com/in/yakobo-andondile-86b018156](https://www.linkedin.com/in/yakobo-andondile-86b018156/)
 
 **Location:** Tanzania
 
